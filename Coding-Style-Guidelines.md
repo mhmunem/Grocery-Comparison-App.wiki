@@ -1,0 +1,1 @@
+When it comes to coding standards, it is important to follow best practices to ensure code readability, maintainability and consistency within our project.

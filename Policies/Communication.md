@@ -1,0 +1,2 @@
+- Reviews on tasks/stories should be done on Jira using the comment system
+- Reporting bugs should be done on Jira using Bugs type and link it to a story with "+ Add" and "relates to"
