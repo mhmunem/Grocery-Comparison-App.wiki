@@ -1,4 +1,5 @@
-##### Coding Best Practices (https://ionic.io/enterprise-guide/react). Here are some best practices and coding style guidance for React Ionic development:
+### Coding Best Practices
+[Ionic](https://ionic.io/enterprise-guide/react). Here are some best practices and coding style guidance for React Ionic development:
 
 # **Coding Style Guidelines**
 
@@ -37,7 +38,7 @@
 * Write comments/docstring explaining the code.
 * Limit the number of function arguments for better readability.
 * **Share Data with Props:** To pass data into a component with props.
-* 
+*
 
 # Component Creation
 

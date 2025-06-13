@@ -1,8 +1,14 @@
 ####  React Native Coding Guidelines
 
 ---
+###### Table of Content
+- [ React Native Coding Guidelines](#react-native-coding-guidelines)
+    - [Table of Content](#table-of-content)
+    - [Naming Conventions](#naming-conventions)
+    - [Component Extensions](#component-extensions)
+    - [File and Folder Structure](#file-and-folder-structure)
+    - [Code Guidelines](#code-guidelines)
 
-[[_TOC_]]
 
 ###### Naming Conventions
 

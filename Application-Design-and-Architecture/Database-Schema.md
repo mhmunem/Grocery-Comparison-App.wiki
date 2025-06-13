@@ -1,4 +1,4 @@
-![image](uploads/751145ae2cad023b255a33561fcb7919/image.png)
+![image](../uploads/751145ae2cad023b255a33561fcb7919/image.png)
 
 ## Database Schema Documentation
 
@@ -28,7 +28,7 @@
 - **Description**: Product information.
 - **Columns**:
   - `id` (serial, primary key): Unique identifier for each product.
-  - `name` (text, not null): Name of the product. 
+  - `name` (text, not null): Name of the product.
   - `brand` (text): Brand of the product e.g.: Value, Pams etc.
   - `details` (text): Details of the product.
   - `amount` (numeric, not null): Amount of the product e.g.: 1L, 5KG etc.
@@ -49,7 +49,7 @@
 - **Columns**:
   - `id` (serial, primary key): Unique identifier for each shopping list item.
   - `amount` (numeric, not null): Amount of the product in the shopping list.
-  - `productID` (int, foreign key): References `products.id`.    
+  - `productID` (int, foreign key): References `products.id`.
 
 #### 6. **category**
 - **Description**: Information about different product categories.
